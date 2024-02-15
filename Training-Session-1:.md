@@ -5,7 +5,10 @@ hi!!!
 
 <h2><p align="center">Training</br>Revision 8</br>Jan 30, 2024<br /> <br /> <br /> </p></h2>
 
-<p align="center"><img src=".//media/image1.png" /></p>
+![image](https://github.com/MicrochipTech/fpga-hls-examples/assets/132939922/fa8c9048-5d16-4713-9e3d-def13262542e)
+
+
+<p align="center"><img src="https://github.com/MicrochipTech/fpga-hls-examples/tree/pdf_2_md/Training1/media/image1.png" /></p>
 
 # Revision History
 
