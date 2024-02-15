@@ -1,4 +1,7 @@
 hi
+![zapdos](https://github.com/MicrochipTech/fpga-hls-examples/assets/132939922/2ac7d453-f167-4126-a103-68e0f5516c66)
+
+
 hi!!!
 <h1><p align="center">SmartHLS™ Training Session 1:</p></h1>
 <h2><p align="center">Image Processing on the PolarFire® Video Kit</p></h2>
